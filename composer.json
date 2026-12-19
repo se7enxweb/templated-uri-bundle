@@ -29,6 +29,7 @@
         "se7enxweb/templated-uri-router": "^5.0.0.1"
     },
     "require-dev": {
+        "monolog/monolog": "^3.0",
         "phpunit/phpunit": "^10.5"
     },
     "autoload": {
