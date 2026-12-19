@@ -26,10 +26,5 @@
         "psr-4": {
             "Hautelook\\TemplatedUriBundle\\": ""
         }
-    },
-    "extra": {
-        "branch-alias": {
-            "dev-main": "4.0.x-dev"
-        }
     }
 }
