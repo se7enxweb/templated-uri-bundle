@@ -1,3 +1,26 @@
+<!-- 7x fork section -->
+# se7enxweb/templated-uri-bundle
+
+**7x fork of [ibexa/templated-uri-bundle](https://github.com/ibexa/templated-uri-bundle) for the Exponential Platform DXP 4.6 line**, maintained by
+[7x](https://se7enx.com).
+
+- Composer package `se7enxweb/templated-uri-bundle`. It replaces `ibexa/templated-uri-bundle`, so every package that requires the upstream name installs
+  this fork instead.
+- It requires 7x packages (`se7enxweb/*`) only, never the upstream `ibexa/*` names.
+- Symfony comes from [7x Synergy](https://github.com/se7enxweb/synergy) `~5.4.61`, the 7x continuation of Symfony.
+- PHP >=7.4 <8.8.
+- Versions continue upstream's numbering: upstream's last release on this line is 3.3.2.2, so 7x releases
+  start at 3.3.2.3 and always sort above the upstream release they replace.
+
+```bash
+composer require se7enxweb/templated-uri-bundle:^3.3.2.3
+```
+
+Issues and pull requests: https://github.com/se7enxweb/templated-uri-bundle. The upstream README follows unchanged.
+
+---
+<!-- /7x fork section -->
+
 Hautelook Templated URI Bundle
 ==============================
 
